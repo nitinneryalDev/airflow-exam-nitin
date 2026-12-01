@@ -1,0 +1,3 @@
+order_id,customer_id,order_date,amount,status
+1012,C05,2026-11-03,220.00,delivered
+,C01,2026-11-03,60.00,pending

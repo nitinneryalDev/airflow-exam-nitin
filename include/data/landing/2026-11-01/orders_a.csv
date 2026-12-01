@@ -1,0 +1,5 @@
+order_id,customer_id,order_date,amount,status
+1001,C01,2026-11-01,250.00,delivered
+1002,C02,2026-11-01,120.50,Delivered
+1003,,2026-11-01,80.00,pending
+1004,C03,2026-11-01,-15.00,cancelled
